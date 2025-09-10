@@ -1,0 +1,7 @@
+.login_button {
+    color: black;
+    font-size:100%;
+}
+.login_button:hover {
+    cursor: pointer;
+}
